@@ -93,3 +93,19 @@ Grating: R400+ G5325
 -[Workshop All](https://www.noao.edu/meetings/gdw/)
 
 -[bad Column ](https://gmos-ifu-1-data-reduction-tutorial-gemini-iraf.readthedocs.io/en/latest/badcolumn.html)
+
+
+# Miscellaneous
+
+To plot the region need to open as Mosaic WCS. Then can put the region. The regionis is 300 x 0.5 arcsec. have to put the angle and that is in the header or observation log. Also top know which one is it serach for the adquisition ones and probably the what that has ROI as Full  
+
+
+ Order here: "https://gmos-ifu-1-data-reduction-tutorial-gemini-iraf.readthedocs.io/en/latest/_images/GMOSIFU-DRChart_cosmetics.png"
+
+# To install pyds9
+
+after clone and sertpup
+sudo apt-get install libxpa-dev
+
+https://www.gemini.edu/sciops/instruments/gmos/multiobject-spectroscopy
+
